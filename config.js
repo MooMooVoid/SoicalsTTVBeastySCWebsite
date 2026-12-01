@@ -19,9 +19,9 @@ window.BEASTY_CONFIG = {
     tags: ["Co-Founder • Living Gold RolePlay", "Fortnite", "GTA V", "Box Fights & FFA", "Music"],
     creatorCode: "TTVBEASTYSC",
     // Tip: Change to "ttvbeastysc" if you ever switch your active Twitch handle.
-    twitchChannel: "ttvbeastysc_",
+    twitchChannel: "ttvbeastysc",
     // Placeholder business email — replace with your preferred contact email.
-    businessEmail: "contact@ttvbeastysc.com",
+    businessEmail: "admin@nors.win",
     copyright: "© 2026 MooMooVoid. All rights reserved."
   },
 
@@ -29,9 +29,9 @@ window.BEASTY_CONFIG = {
     {
       id: "twitch",
       name: "Twitch",
-      handle: "twitch.tv/ttvbeastysc_",
+      handle: "twitch.tv/ttvbeastysc",
       description: "Fortnite, GTA V marathons & live community customs",
-      url: "https://www.twitch.tv/ttvbeastysc_",
+      url: "https://www.twitch.tv/ttvbeastysc",
       accent: "#9146ff",
       featured: true,
       badge: "LIVE",

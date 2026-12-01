@@ -131,24 +131,9 @@ window.BEASTY_CONFIG = {
     portalUrl: "https://www.fortnite.com/@ttvbeastysc",
     maps: [
       {
-        title: "Free-For-All Arena",
-        mode: "FFA • Fast Respawn",
-        description: "Non-stop warmups, rapid eliminations, and high-tempo combat built for sharp mechanics.",
-        // Optional: paste your 12-digit Fortnite Island Code (e.g., "1234-5678-9012") to enable 1-click copy.
-        islandCode: "",
-        url: "https://www.fortnite.com/@ttvbeastysc"
-      },
-      {
-        title: "Box Fight Arenas",
-        mode: "Box Fights • Competitive",
-        description: "Clean build grids, tight peeks, and clutch 1v1 or squad rounds designed for practice and wagers.",
-        islandCode: "",
-        url: "https://www.fortnite.com/@ttvbeastysc"
-      },
-      {
-        title: "Community Custom Lobbies",
-        mode: "Customs • Live on Stream",
-        description: "Squad up with Beasty HQ during live Twitch streams for viewer customs, mini-games, and highlights.",
+        title: "First Person FFA Box Fights",
+        mode: "First Person • FFA Box Fights",
+        description: "Jump into fast-paced first-person free-for-all box fights by TTVBeastySC.",
         islandCode: "",
         url: "https://www.fortnite.com/@ttvbeastysc"
       }

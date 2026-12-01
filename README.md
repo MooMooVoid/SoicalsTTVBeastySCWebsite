@@ -27,7 +27,7 @@ A zero-build, dark neon gaming / esports creator social hub built with static **
 
 All links, text, and schedule entries live in `config.js`:
 
-- **Twitch channel**: Set `brand.twitchChannel` to `"ttvbeastysc_"` or `"ttvbeastysc"`.
+- **Twitch channel**: Set `brand.twitchChannel` and the Twitch social URL in `config.js` to the channel name without `twitch.tv/`. The current channel is `ttvbeastysc`.
 - **Avatar image**: Replace `assets/avatar.svg` or point `brand.avatar` to your own `.png` / `.jpg` / `.webp`.
 - **Fortnite Island Codes**: Add any 12-digit code (e.g., `"1234-5678-9012"`) to `islandCode` in `config.js` to turn that map card button into a 1-click code copy button.
 - **Business email & schedule**: Update `brand.businessEmail` and `schedule` in `config.js`.

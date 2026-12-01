@@ -236,7 +236,7 @@
     const toggleChatBtn = document.getElementById("toggle-chat-btn");
     if (!stage) return;
 
-    const channel = brand.twitchChannel || "ttvbeastysc_";
+    const channel = brand.twitchChannel || "ttvbeastysc";
     const twitchUrl = "https://www.twitch.tv/" + encodeURIComponent(channel);
 
     if (channelLabel) channelLabel.textContent = "twitch.tv/" + channel;

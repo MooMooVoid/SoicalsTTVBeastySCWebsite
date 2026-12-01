@@ -1,0 +1,467 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#06070d" />
+  <title>TTVBeastySC | Official Social Hub</title>
+  <meta
+    name="description"
+    content="Official social hub for TTVBeastySC — live Twitch streams, YouTube highlights, Beasty HQ Discord, Fortnite Creative maps (code TTVBEASTYSC), and Zachary Marlow music."
+  />
+
+  <!-- Inline SVG Favicon -->
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%2306070d'/%3E%3Cpolygon points='32,6 56,19 56,45 32,58 8,45 8,19' fill='%230b0e18' stroke='%239146ff' stroke-width='3'/%3E%3Cpath d='M35 16 L22 33 L31 33 L27 49 L43 29 L33 29 Z' fill='%2300f0ff'/%3E%3C/svg%3E"
+  />
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@500;700;800&family=Orbitron:wght@600;700;800;900&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Background Layers -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-orb orb-purple" aria-hidden="true"></div>
+  <div class="bg-orb orb-cyan" aria-hidden="true"></div>
+  <div class="bg-noise" aria-hidden="true"></div>
+
+  <!-- Sticky Glass Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-logo" aria-label="TTVBeastySC Home">
+        <span class="brand-badge-dot" aria-hidden="true"></span>
+        <span class="brand-logo-text" id="header-brand-name">TTVBeastySC</span>
+      </a>
+
+      <nav class="main-nav" id="main-nav" aria-label="Primary navigation">
+        <a href="#socials" class="nav-link">Socials</a>
+        <a href="#live" class="nav-link">Live</a>
+        <a href="#fortnite" class="nav-link">Fortnite</a>
+        <a href="#music" class="nav-link">Music</a>
+        <a href="#schedule" class="nav-link">Schedule</a>
+      </nav>
+
+      <div class="header-actions">
+        <button
+          type="button"
+          class="code-pill"
+          data-copy-code
+          aria-label="Copy Fortnite creator code TTVBEASTYSC"
+          title="Click to copy creator code"
+        >
+          <span class="code-pill-label">Code:</span>
+          <strong class="code-pill-value" data-creator-code>TTVBEASTYSC</strong>
+          <span class="code-pill-icon" data-icon="copy" aria-hidden="true"></span>
+        </button>
+
+        <button
+          type="button"
+          class="btn-icon-glass"
+          id="open-share-btn"
+          aria-label="Share this social hub"
+          title="Share Hub"
+        >
+          <span data-icon="share" aria-hidden="true"></span>
+        </button>
+
+        <button
+          type="button"
+          class="mobile-menu-toggle"
+          id="mobile-menu-toggle"
+          aria-label="Toggle navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <nav class="mobile-nav-links" aria-label="Mobile navigation">
+        <a href="#socials" class="mobile-nav-link">Socials</a>
+        <a href="#live" class="mobile-nav-link">Live Stream</a>
+        <a href="#fortnite" class="mobile-nav-link">Fortnite Maps</a>
+        <a href="#music" class="mobile-nav-link">Music</a>
+        <a href="#schedule" class="mobile-nav-link">Schedule &amp; Discord</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="container">
+        <div class="hero-card glass-card reveal is-visible">
+          <div class="hero-avatar-wrap">
+            <div class="avatar-neon-ring" aria-hidden="true"></div>
+            <img
+              src="assets/avatar.svg"
+              alt="TTVBeastySC avatar"
+              class="hero-avatar"
+              id="hero-avatar"
+              width="136"
+              height="136"
+            />
+            <div class="status-pill" id="hero-status">
+              <span class="status-dot" aria-hidden="true"></span>
+              <span id="hero-status-text">LIVE &amp; GRINDING</span>
+            </div>
+          </div>
+
+          <div class="hero-title-row">
+            <h1 class="hero-title" id="hero-name">TTVBeastySC</h1>
+            <span class="verified-badge" title="Official Creator Hub" aria-label="Verified Creator">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" aria-hidden="true">
+                <circle cx="12" cy="12" r="10" fill="url(#vGrad)" />
+                <path d="M8.5 12.3L10.9 14.7L15.8 9.6" stroke="#06070d" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" />
+                <defs>
+                  <linearGradient id="vGrad" x1="0" y1="0" x2="24" y2="24" gradientUnits="userSpaceOnUse">
+                    <stop stop-color="#00f0ff" />
+                    <stop offset="1" stop-color="#9146ff" />
+                  </linearGradient>
+                </defs>
+              </svg>
+            </span>
+          </div>
+
+          <p class="hero-tagline" id="hero-tagline">
+            Co-Founder of Living Gold RolePlay • Live Streamer • Fortnite Creative Builder • Music Artist
+          </p>
+
+          <p class="hero-bio" id="hero-bio">
+            Co-Founder of Living Gold RolePlay. High-energy Fortnite &amp; GTA V streams, custom Box Fight &amp; FFA maps, and original music. Join Beasty HQ and support the grind with code TTVBEASTYSC.
+          </p>
+
+          <div class="hero-tags" id="hero-tags" aria-label="Content categories"></div>
+
+          <div class="hero-cta-row">
+            <a
+              href="https://www.twitch.tv/ttvbeastysc_"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-primary"
+              id="hero-twitch-cta"
+            >
+              <span class="btn-icon" data-icon="twitch" aria-hidden="true"></span>
+              <span>Watch on Twitch</span>
+            </a>
+
+            <a
+              href="https://discord.gg/58PcSyPRHR"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+              id="hero-discord-cta"
+            >
+              <span class="btn-icon" data-icon="discord" aria-hidden="true"></span>
+              <span>Join Beasty HQ Discord</span>
+            </a>
+          </div>
+
+          <!-- Support-A-Creator Code Bar -->
+          <div class="creator-code-bar" aria-label="Support-A-Creator Code">
+            <div class="creator-code-info">
+              <span class="creator-code-kicker">FORTNITE &amp; EPIC ITEM SHOP</span>
+              <div class="creator-code-display">
+                <span class="creator-code-prefix">CODE:</span>
+                <code class="creator-code-text" data-creator-code>TTVBEASTYSC</code>
+              </div>
+            </div>
+
+            <button
+              type="button"
+              class="btn btn-copy-code"
+              data-copy-code
+              id="hero-copy-code-btn"
+            >
+              <span class="btn-icon" data-icon="copy" aria-hidden="true"></span>
+              <span class="copy-btn-label">Copy Code</span>
+              <span class="spark-layer" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Social Hub Bento Grid -->
+    <section class="section" id="socials">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">CONNECT EVERYWHERE</span>
+          <h2 class="section-title">Official Social Hub</h2>
+          <p class="section-subtitle">
+            Follow every channel for live streams, highlights, custom maps, and music drops.
+          </p>
+        </div>
+
+        <div class="socials-grid" id="socials-grid"></div>
+      </div>
+    </section>
+
+    <!-- Live Broadcast Stage -->
+    <section class="section" id="live">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">BROADCAST STAGE</span>
+          <h2 class="section-title">Live on Twitch</h2>
+          <p class="section-subtitle">
+            Catch live Fortnite customs, Box Fights, and GTA V marathons directly with the squad.
+          </p>
+        </div>
+
+        <div class="broadcast-frame glass-card reveal">
+          <div class="broadcast-toolbar">
+            <div class="broadcast-channel-meta">
+              <span class="live-indicator-badge">
+                <span class="status-dot" aria-hidden="true"></span>
+                TWITCH
+              </span>
+              <span class="broadcast-channel-name" id="broadcast-channel-label">
+                twitch.tv/ttvbeastysc_
+              </span>
+            </div>
+
+            <div class="broadcast-controls">
+              <button
+                type="button"
+                class="btn btn-ghost btn-sm"
+                id="toggle-chat-btn"
+                aria-pressed="false"
+              >
+                <span class="btn-icon" data-icon="chat" aria-hidden="true"></span>
+                <span>Toggle Chat</span>
+              </button>
+
+              <a
+                href="https://www.twitch.tv/ttvbeastysc_"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary btn-sm"
+                id="broadcast-open-twitch"
+              >
+                <span>Open on Twitch</span>
+                <span class="btn-icon" data-icon="external" aria-hidden="true"></span>
+              </a>
+            </div>
+          </div>
+
+          <div class="twitch-stage-body" id="twitch-stage-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Fortnite Creative & Creator Code -->
+    <section class="section" id="fortnite">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">FORTNITE CREATIVE</span>
+          <h2 class="section-title">Custom Maps &amp; Creator Code</h2>
+          <p class="section-subtitle">
+            Jump into TTVBeastySC islands and support the channel in the Epic Games Item Shop.
+          </p>
+        </div>
+
+        <div class="fortnite-maps-grid" id="fortnite-maps-grid"></div>
+
+        <div class="sac-banner glass-card reveal">
+          <div class="sac-banner-content">
+            <span class="sac-pill">#EpicPartner / Support-A-Creator</span>
+            <h3>Use Code <span class="text-gradient" data-creator-code>TTVBEASTYSC</span> in the Item Shop</h3>
+            <p>
+              Every skin, emote, and bundle purchased with code <strong data-creator-code>TTVBEASTYSC</strong> directly fuels more streams, custom maps, and community giveaways.
+            </p>
+          </div>
+
+          <div class="sac-banner-actions">
+            <button type="button" class="btn btn-copy-code" data-copy-code>
+              <span class="btn-icon" data-icon="copy" aria-hidden="true"></span>
+              <span class="copy-btn-label">Copy Code</span>
+              <span class="spark-layer" aria-hidden="true"></span>
+            </button>
+
+            <a
+              href="https://www.fortnite.com/@ttvbeastysc"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-secondary"
+              id="fortnite-portal-link"
+            >
+              <span>Creator Portal</span>
+              <span class="btn-icon" data-icon="external" aria-hidden="true"></span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Music Spotlight -->
+    <section class="section" id="music">
+      <div class="container">
+        <div class="music-card glass-card reveal">
+          <div class="music-visual" aria-hidden="true">
+            <div class="equalizer">
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+              <span></span>
+            </div>
+          </div>
+
+          <div class="music-content">
+            <span class="section-eyebrow">ORIGINAL MUSIC</span>
+            <h2 class="music-title" id="music-artist-name">Zachary Marlow</h2>
+            <p class="music-handle" id="music-channel-handle">@ZacharyMarlowOfficial</p>
+            <p class="music-description" id="music-description">
+              Beyond gaming and live streams, listen to original music tracks and releases on the official Zachary Marlow YouTube channel.
+            </p>
+            <div class="music-actions">
+              <a
+                href="https://www.youtube.com/@ZacharyMarlowOfficial"
+                target="_blank"
+                rel="noopener noreferrer"
+                class="btn btn-primary"
+                id="music-cta-link"
+              >
+                <span class="btn-icon" data-icon="music" aria-hidden="true"></span>
+                <span>Listen on YouTube</span>
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Schedule & Beasty HQ Community -->
+    <section class="section" id="schedule">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="section-eyebrow">SQUAD &amp; STREAM TIMES</span>
+          <h2 class="section-title">Schedule &amp; Beasty HQ</h2>
+          <p class="section-subtitle">
+            Lock in for live streams and join the community Discord for custom games and live pings.
+          </p>
+        </div>
+
+        <div class="community-split">
+          <div class="glass-card schedule-card reveal">
+            <div class="card-top-row">
+              <h3>Weekly Stream Lineup</h3>
+              <span class="card-micro-badge">CUSTOMIZABLE</span>
+            </div>
+            <div class="schedule-list" id="schedule-list"></div>
+          </div>
+
+          <div class="glass-card discord-card reveal">
+            <div class="card-top-row">
+              <h3>Beasty HQ Community</h3>
+              <span class="card-micro-badge discord-badge">DISCORD</span>
+            </div>
+            <p class="discord-lead">
+              Your home base for custom Fortnite lobbies, GTA V sessions, and connecting with the community off-stream.
+            </p>
+            <ul class="discord-perks">
+              <li><span class="perk-dot" aria-hidden="true"></span>Custom Lobbies &amp; Map Testing</li>
+              <li><span class="perk-dot" aria-hidden="true"></span>Squad Up Voice Channels</li>
+              <li><span class="perk-dot" aria-hidden="true"></span>Instant Going-Live Alerts</li>
+              <li><span class="perk-dot" aria-hidden="true"></span>Community Highlights &amp; Giveaways</li>
+            </ul>
+            <a
+              href="https://discord.gg/58PcSyPRHR"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="btn btn-discord"
+              id="community-discord-link"
+            >
+              <span class="btn-icon" data-icon="discord" aria-hidden="true"></span>
+              <span>Join Beasty HQ</span>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <strong id="footer-brand-name">TTVBeastySC</strong>
+        <span>Official Creator Social Hub • Code: <strong data-creator-code>TTVBEASTYSC</strong></span>
+        <span class="footer-copyright" id="footer-copyright">&copy; 2026 MooMooVoid. All rights reserved.</span>
+      </div>
+
+      <div class="footer-links">
+        <a href="https://www.twitch.tv/ttvbeastysc_" target="_blank" rel="noopener noreferrer">Twitch</a>
+        <a href="https://www.youtube.com/@TTVBeastySC" target="_blank" rel="noopener noreferrer">YouTube</a>
+        <a href="https://discord.gg/58PcSyPRHR" target="_blank" rel="noopener noreferrer">Discord</a>
+        <a href="https://www.fortnite.com/@ttvbeastysc" target="_blank" rel="noopener noreferrer">Fortnite</a>
+      </div>
+
+      <div class="footer-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="copy-email-btn">
+          <span>Business Inquiries</span>
+        </button>
+        <a href="#top" class="btn btn-ghost btn-sm" aria-label="Back to top">Top &uarr;</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Share Modal -->
+  <div
+    class="modal-backdrop"
+    id="share-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="share-modal-title"
+    hidden
+  >
+    <div class="modal-card glass-card">
+      <div class="modal-header">
+        <h3 id="share-modal-title">Share TTVBeastySC Hub</h3>
+        <button type="button" class="btn-icon-glass" id="close-share-btn" aria-label="Close share dialog">
+          &times;
+        </button>
+      </div>
+      <p class="modal-subtitle">
+        Send this hub link to friends or drop it in chat so everyone can find all TTVBeastySC socials in one place.
+      </p>
+      <div class="share-url-box">
+        <input type="text" id="share-url-input" readonly aria-label="Share URL" />
+        <button type="button" class="btn btn-primary btn-sm" id="copy-share-url-btn">Copy Link</button>
+      </div>
+      <div class="modal-footer-actions">
+        <button type="button" class="btn btn-secondary btn-sm" id="native-share-btn">
+          <span class="btn-icon" data-icon="share" aria-hidden="true"></span>
+          <span>Device Share</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden>
+    <span class="toast-icon" data-icon="check" aria-hidden="true"></span>
+    <span class="toast-message" id="toast-message">Copied to clipboard!</span>
+  </div>
+
+  <!-- Classic Scripts (file:// friendly) -->
+  <script src="config.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

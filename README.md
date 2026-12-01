@@ -5,7 +5,7 @@ A zero-build, dark neon gaming / esports creator social hub built with static **
 ## Features
 
 - **Creator Identity Hero**: Animated neon avatar ring, live status badge, Co-Founder of Living Gold RolePlay bio & tags, quick CTAs for Twitch & Beasty HQ Discord, and a 1-click **Copy Creator Code (`TTVBEASTYSC`)** bar with neon spark feedback.
-- **Social Hub Bento Grid**: Featured cards for Twitch and YouTube plus Discord (`Beasty HQ`), TikTok, X (Twitter), Instagram, Fortnite Creator Portal, and Music (`Zachary Marlow`).
+- **Social Hub Bento Grid**: Featured cards for Twitch and YouTube plus Discord communities (`Beasty HQ` and Living Gold RolePlay), TikTok, X (Twitter), Instagram, Fortnite Creator Portal, and Music (`Zachary Marlow`).
 - **Smart Twitch Live Stage**: Automatically embeds the live Twitch player and toggleable dark chat when served over `http://` or `https://` (and renders a polished Watch Live card when opened directly via `file://`).
 - **Fortnite Creative Showcase**: Dedicated cards for Free-For-All, Box Fight Arenas, and Community Custom Lobbies, plus Support-A-Creator callout.
 - **Music Spotlight & Stream Schedule**: Highlights `@ZacharyMarlowOfficial` with an animated neon equalizer alongside a customizable weekly stream lineup.

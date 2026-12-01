@@ -60,6 +60,17 @@ window.BEASTY_CONFIG = {
       icon: "discord"
     },
     {
+      id: "living-gold-discord",
+      name: "Living Gold RolePlay Discord",
+      handle: "Living Gold RolePlay",
+      description: "Join the Living Gold RolePlay community on Discord",
+      url: "https://discord.gg/xGACqxMCkp",
+      accent: "#5865f2",
+      featured: false,
+      badge: "COMMUNITY",
+      icon: "discord"
+    },
+    {
       id: "tiktok",
       name: "TikTok",
       handle: "@ttvbeastysc",

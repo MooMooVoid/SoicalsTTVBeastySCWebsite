@@ -11,7 +11,7 @@ window.BEASTY_CONFIG = {
     handle: "@ttvbeastysc",
     tagline: "Co-Founder of Living Gold RolePlay • Live Streamer • Fortnite Creative Builder • Music Artist",
     bio: "Co-Founder of Living Gold RolePlay. High-energy Fortnite & GTA V streams, custom Box Fight & FFA maps, and original music. Join Beasty HQ and support the grind with code TTVBEASTYSC.",
-    avatar: "assets/avatar.svg",
+    avatar: "assets/avatar.jpg",
     status: {
       text: "LIVE & GRINDING",
       isLive: true
@@ -50,8 +50,8 @@ window.BEASTY_CONFIG = {
     },
     {
       id: "discord",
-      name: "Discord (Beasty HQ)",
-      handle: "Beasty HQ",
+      name: "Discord (Beasty Nation)",
+      handle: "Beasty Nation",
       description: "Join custom lobbies, squad up & get going-live pings",
       url: "https://discord.gg/58PcSyPRHR",
       accent: "#5865f2",

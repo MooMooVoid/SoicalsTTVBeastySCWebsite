@@ -73,9 +73,9 @@ window.BEASTY_CONFIG = {
     {
       id: "tiktok",
       name: "TikTok",
-      handle: "@ttvbeastysc",
+      handle: "@lgbeasty",
       description: "Daily gaming clips, clutches & funny stream moments",
-      url: "https://www.tiktok.com/@ttvbeastysc",
+      url: "https://www.tiktok.com/@lgbeasty",
       accent: "#00f0ff",
       featured: false,
       badge: "",
